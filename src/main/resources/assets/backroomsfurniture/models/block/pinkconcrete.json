@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/cube_bottom_top","textures":{"side":"backroomsfurniture:block/pa_pinkconcrete_side","top":"backroomsfurniture:block/pa_pinkconcrete_up","bottom":"backroomsfurniture:block/pa_pinkconcrete_down"},"render_type":"minecraft:solid"}

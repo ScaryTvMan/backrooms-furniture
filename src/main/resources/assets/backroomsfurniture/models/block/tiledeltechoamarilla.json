@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","loader":"forge:obj","model":"backroomsfurniture:models/block/tiledeltechoamarilla.obj","flip_v":true,"ambientocclusion":false,"textures":{"t":"backroomsfurniture:block/pa_tiledeltechoamarilla","particle":"backroomsfurniture:block/pa_tiledeltechoamarilla"},"render_type":"minecraft:solid"}

@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","loader":"forge:obj","model":"backroomsfurniture:models/block/antisuel.obj","flip_v":true,"ambientocclusion":false,"textures":{"t":"backroomsfurniture:block/pa_antisuel","particle":"backroomsfurniture:block/pa_antisuel"},"render_type":"minecraft:solid"}

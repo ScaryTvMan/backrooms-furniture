@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","loader":"forge:obj","model":"backroomsfurniture:models/block/chair43.obj","flip_v":true,"ambientocclusion":false,"textures":{"t":"backroomsfurniture:block/pa_chair43","particle":"backroomsfurniture:block/pa_chair43"},"render_type":"minecraft:cutout"}

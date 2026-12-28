@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","loader":"forge:obj","model":"backroomsfurniture:models/block/cortinas2negras.obj","flip_v":true,"ambientocclusion":false,"textures":{"t":"backroomsfurniture:block/pa_cortinas2negras","particle":"backroomsfurniture:block/pa_cortinas2negras"},"render_type":"minecraft:solid"}

@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"backroomsfurniture:block/camablanca"},"facing=east":{"model":"backroomsfurniture:block/camablanca","y":90},"facing=south":{"model":"backroomsfurniture:block/camablanca","y":180},"facing=west":{"model":"backroomsfurniture:block/camablanca","y":270}}}

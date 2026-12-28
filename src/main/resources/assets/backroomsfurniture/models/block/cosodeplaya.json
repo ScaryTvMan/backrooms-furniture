@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","loader":"forge:obj","model":"backroomsfurniture:models/block/cosodeplaya.obj","flip_v":true,"ambientocclusion":false,"textures":{"t":"backroomsfurniture:block/pa_cosodeplaya","particle":"backroomsfurniture:block/pa_cosodeplaya"},"render_type":"minecraft:cutout"}

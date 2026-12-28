@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"backroomsfurniture:block/camaazul"},"facing=east":{"model":"backroomsfurniture:block/camaazul","y":90},"facing=south":{"model":"backroomsfurniture:block/camaazul","y":180},"facing=west":{"model":"backroomsfurniture:block/camaazul","y":270}}}

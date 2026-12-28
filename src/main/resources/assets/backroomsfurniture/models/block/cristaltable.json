@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","loader":"forge:obj","model":"backroomsfurniture:models/block/cristaltable.obj","flip_v":true,"ambientocclusion":false,"textures":{"t":"backroomsfurniture:block/pa_cristaltable","particle":"backroomsfurniture:block/pa_cristaltable"},"render_type":"minecraft:cutout"}

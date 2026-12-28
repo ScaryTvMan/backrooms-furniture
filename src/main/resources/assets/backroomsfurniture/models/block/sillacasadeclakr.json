@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","loader":"forge:obj","model":"backroomsfurniture:models/block/sillacasadeclakr.obj","flip_v":true,"ambientocclusion":false,"textures":{"t":"backroomsfurniture:block/pa_sillacasadeclakr","particle":"backroomsfurniture:block/pa_sillacasadeclakr"},"render_type":"minecraft:solid"}

@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","loader":"forge:obj","model":"backroomsfurniture:models/block/mitadalfbra.obj","flip_v":true,"ambientocclusion":false,"textures":{"t":"backroomsfurniture:block/pa_mitadalfbra","particle":"backroomsfurniture:block/pa_mitadalfbra"},"render_type":"minecraft:solid"}

@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","loader":"forge:obj","model":"backroomsfurniture:models/block/cajaherramientas.obj","flip_v":true,"ambientocclusion":false,"textures":{"t":"backroomsfurniture:block/pa_cajaherramientas","particle":"backroomsfurniture:block/pa_cajaherramientas"},"render_type":"minecraft:cutout"}

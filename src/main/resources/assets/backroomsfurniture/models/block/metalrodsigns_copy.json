@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","loader":"forge:obj","model":"backroomsfurniture:models/block/metalrodsigns_copy.obj","flip_v":true,"ambientocclusion":false,"textures":{"t":"backroomsfurniture:block/pa_metalrodsigns_copy","particle":"backroomsfurniture:block/pa_metalrodsigns_copy"},"render_type":"minecraft:cutout"}

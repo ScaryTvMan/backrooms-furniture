@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","loader":"forge:obj","model":"backroomsfurniture:models/block/cajoneraconjaones2white.obj","flip_v":true,"ambientocclusion":false,"textures":{"t":"backroomsfurniture:block/pa_cajoneraconjaones2white","particle":"backroomsfurniture:block/pa_cajoneraconjaones2white"},"render_type":"minecraft:solid"}

@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","loader":"forge:obj","model":"backroomsfurniture:models/block/ventana5.obj","flip_v":true,"ambientocclusion":false,"textures":{"t":"backroomsfurniture:block/pa_ventana5","particle":"backroomsfurniture:block/pa_ventana5"},"render_type":"minecraft:solid"}

@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"backroomsfurniture:block/lucesdesuelo"},"facing=east":{"model":"backroomsfurniture:block/lucesdesuelo","y":90},"facing=south":{"model":"backroomsfurniture:block/lucesdesuelo","y":180},"facing=west":{"model":"backroomsfurniture:block/lucesdesuelo","y":270}}}

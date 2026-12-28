@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","loader":"forge:obj","model":"backroomsfurniture:models/block/lavalava.obj","flip_v":true,"ambientocclusion":false,"textures":{"t":"backroomsfurniture:block/pa_lavalava","particle":"backroomsfurniture:block/pa_lavalava"},"render_type":"minecraft:solid"}

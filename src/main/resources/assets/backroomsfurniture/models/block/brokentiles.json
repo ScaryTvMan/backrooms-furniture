@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","loader":"forge:obj","model":"backroomsfurniture:models/block/brokentiles.obj","flip_v":true,"ambientocclusion":false,"textures":{"t":"backroomsfurniture:block/pa_brokentiles","particle":"backroomsfurniture:block/pa_brokentiles"},"render_type":"minecraft:solid"}

@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","loader":"forge:obj","model":"backroomsfurniture:models/block/cajonera3.obj","flip_v":true,"ambientocclusion":false,"textures":{"t":"backroomsfurniture:block/pa_cajonera3","particle":"backroomsfurniture:block/pa_cajonera3"},"render_type":"minecraft:solid"}

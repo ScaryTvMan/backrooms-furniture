@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","loader":"forge:obj","model":"backroomsfurniture:models/block/gasstove.obj","flip_v":true,"ambientocclusion":false,"textures":{"t":"backroomsfurniture:block/pa_gasstove","particle":"backroomsfurniture:block/pa_gasstove"},"render_type":"minecraft:cutout"}

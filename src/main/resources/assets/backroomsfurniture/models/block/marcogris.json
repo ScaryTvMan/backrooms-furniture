@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","loader":"forge:obj","model":"backroomsfurniture:models/block/marcogris.obj","flip_v":true,"ambientocclusion":false,"textures":{"t":"backroomsfurniture:block/pa_marcogris","particle":"backroomsfurniture:block/pa_marcogris"},"render_type":"minecraft:solid"}

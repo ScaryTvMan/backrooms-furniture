@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","loader":"forge:obj","model":"backroomsfurniture:models/block/esquinaazul.obj","flip_v":true,"ambientocclusion":false,"textures":{"t":"backroomsfurniture:block/pa_esquinaazul","particle":"backroomsfurniture:block/pa_esquinaazul"},"render_type":"minecraft:solid"}

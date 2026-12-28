@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","loader":"forge:obj","model":"backroomsfurniture:models/block/monoblockchair.obj","flip_v":true,"ambientocclusion":false,"textures":{"t":"backroomsfurniture:block/pa_monoblockchair","particle":"backroomsfurniture:block/pa_monoblockchair"},"render_type":"minecraft:cutout"}

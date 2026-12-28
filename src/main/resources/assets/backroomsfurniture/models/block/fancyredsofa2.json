@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","loader":"forge:obj","model":"backroomsfurniture:models/block/fancyredsofa2.obj","flip_v":true,"ambientocclusion":false,"textures":{"t":"backroomsfurniture:block/pa_fancyredsofa2","particle":"backroomsfurniture:block/pa_fancyredsofa2"},"render_type":"minecraft:solid"}

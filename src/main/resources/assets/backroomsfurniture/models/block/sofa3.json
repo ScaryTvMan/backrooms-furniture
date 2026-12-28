@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","loader":"forge:obj","model":"backroomsfurniture:models/block/sofa3.obj","flip_v":true,"ambientocclusion":false,"textures":{"t":"backroomsfurniture:block/pa_sofa3","particle":"backroomsfurniture:block/pa_sofa3"},"render_type":"minecraft:solid"}

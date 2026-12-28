@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","loader":"forge:obj","model":"backroomsfurniture:models/block/quixelhalfwithwood.obj","flip_v":true,"ambientocclusion":false,"textures":{"t":"backroomsfurniture:block/pa_quixelhalfwithwood","particle":"backroomsfurniture:block/pa_quixelhalfwithwood"},"render_type":"minecraft:solid"}

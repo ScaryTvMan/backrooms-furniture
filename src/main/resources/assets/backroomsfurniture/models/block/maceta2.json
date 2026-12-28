@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","loader":"forge:obj","model":"backroomsfurniture:models/block/maceta2.obj","flip_v":true,"ambientocclusion":false,"textures":{"t":"backroomsfurniture:block/pa_maceta2","particle":"backroomsfurniture:block/pa_maceta2"},"render_type":"minecraft:cutout"}

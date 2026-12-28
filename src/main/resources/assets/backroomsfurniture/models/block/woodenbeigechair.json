@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","loader":"forge:obj","model":"backroomsfurniture:models/block/woodenbeigechair.obj","flip_v":true,"ambientocclusion":false,"textures":{"t":"backroomsfurniture:block/pa_woodenbeigechair","particle":"backroomsfurniture:block/pa_woodenbeigechair"},"render_type":"minecraft:cutout"}

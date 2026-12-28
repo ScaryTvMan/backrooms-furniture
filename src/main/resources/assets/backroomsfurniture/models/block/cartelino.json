@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","loader":"forge:obj","model":"backroomsfurniture:models/block/cartelino.obj","flip_v":true,"ambientocclusion":false,"textures":{"t":"backroomsfurniture:block/pa_cartelino","particle":"backroomsfurniture:block/pa_cartelino"},"render_type":"minecraft:solid"}

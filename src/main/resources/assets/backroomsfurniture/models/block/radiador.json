@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","loader":"forge:obj","model":"backroomsfurniture:models/block/radiador.obj","flip_v":true,"ambientocclusion":false,"textures":{"t":"backroomsfurniture:block/pa_radiador","particle":"backroomsfurniture:block/pa_radiador"},"render_type":"minecraft:cutout"}

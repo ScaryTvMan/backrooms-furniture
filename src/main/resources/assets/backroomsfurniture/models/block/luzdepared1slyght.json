@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","loader":"forge:obj","model":"backroomsfurniture:models/block/luzdepared1slyght.obj","flip_v":true,"ambientocclusion":false,"textures":{"t":"backroomsfurniture:block/pa_luzdepared1slyght","particle":"backroomsfurniture:block/pa_luzdepared1slyght"},"render_type":"minecraft:solid"}

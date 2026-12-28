@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","loader":"forge:obj","model":"backroomsfurniture:models/block/vintagefoco1.obj","flip_v":true,"ambientocclusion":false,"textures":{"t":"backroomsfurniture:block/pa_vintagefoco1","particle":"backroomsfurniture:block/pa_vintagefoco1"},"render_type":"minecraft:solid"}

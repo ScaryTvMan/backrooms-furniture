@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","loader":"forge:obj","model":"backroomsfurniture:models/block/metalstairs.obj","flip_v":true,"ambientocclusion":false,"textures":{"t":"backroomsfurniture:block/pa_metalstairs","particle":"backroomsfurniture:block/pa_metalstairs"},"render_type":"minecraft:solid"}

@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","loader":"forge:obj","model":"backroomsfurniture:models/block/beachloom.obj","flip_v":true,"ambientocclusion":false,"textures":{"t":"backroomsfurniture:block/pa_beachloom","particle":"backroomsfurniture:block/pa_beachloom"},"render_type":"minecraft:solid"}

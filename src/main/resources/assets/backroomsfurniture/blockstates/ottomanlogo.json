@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"backroomsfurniture:block/ottomanlogo"},"facing=east":{"model":"backroomsfurniture:block/ottomanlogo","y":90},"facing=south":{"model":"backroomsfurniture:block/ottomanlogo","y":180},"facing=west":{"model":"backroomsfurniture:block/ottomanlogo","y":270}}}

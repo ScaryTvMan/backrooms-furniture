@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","loader":"forge:obj","model":"backroomsfurniture:models/block/beachchair.obj","flip_v":true,"ambientocclusion":false,"textures":{"t":"backroomsfurniture:block/pa_beachchair","particle":"backroomsfurniture:block/pa_beachchair"},"render_type":"minecraft:cutout"}

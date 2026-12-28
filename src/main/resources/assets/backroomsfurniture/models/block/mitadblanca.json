@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","loader":"forge:obj","model":"backroomsfurniture:models/block/mitadblanca.obj","flip_v":true,"ambientocclusion":false,"textures":{"t":"backroomsfurniture:block/pa_mitadblanca","particle":"backroomsfurniture:block/pa_mitadblanca"},"render_type":"minecraft:solid"}

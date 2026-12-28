@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","loader":"forge:obj","model":"backroomsfurniture:models/block/placadeanuncio.obj","flip_v":true,"ambientocclusion":false,"textures":{"t":"backroomsfurniture:block/pa_placadeanuncio","particle":"backroomsfurniture:block/pa_placadeanuncio"},"render_type":"minecraft:solid"}
