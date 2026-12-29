@@ -6,9 +6,9 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.MobCategory;
 import net.minecraft.world.item.*;
-import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.properties.BlockSetType;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import net.minecraftforge.eventbus.api.IEventBus;
@@ -68,14 +68,37 @@ public class BackroomsFurniture {
                 .strength(d.hard, d.resist)
                 .friction(d.friction)
                 .lightLevel(state -> d.light)
-                .sound("stone".equals(d.sound) ? SoundType.STONE : SoundType.WOOD);
+                .sound(sound(d.sound));
         if (!d.full && !"slab".equals(d.type)) p.noOcclusion();
         if (d.box == null) p.noCollission();
         return switch (d.type) {
             case "slab" -> new DecorSlabBlock(p, d);
             case "wall" -> new DecorWallBlock(p, d);
+            case "pillar" -> new RotatedPillarBlock(p);
+            case "glazed" -> new GlazedTerracottaBlock(p);
+            case "glass_block" -> new GlassBlock(p.isViewBlocking((s, l, pos) -> false).isSuffocating((s, l, pos) -> false));
+            case "trapdoor" -> new TrapDoorBlock(p, BlockSetType.ACACIA);
+            case "trapdoor_dark" -> new TrapDoorBlock(p, BlockSetType.DARK_OAK);
+            case "web" -> new WebBlock(p.noCollission());
+            case "ladder" -> new LadderBlock(p) { };
+            case "vine" -> new VineBlock(p.noCollission());
+            case "hanging_vine" -> new HangingVineBlock(p.noCollission());
             case "facing" -> new FacingDecorBlock(p, d);
             default -> new DecorBlock(p, d);
+        };
+    }
+
+    private static SoundType sound(String name) {
+        return switch (name) {
+            case "stone" -> SoundType.STONE;
+            case "metal" -> SoundType.METAL;
+            case "glass" -> SoundType.GLASS;
+            case "wool" -> SoundType.WOOL;
+            case "web" -> SoundType.WOOL;
+            case "ladder" -> SoundType.LADDER;
+            case "vine" -> SoundType.VINE;
+            case "froglight" -> SoundType.FROGLIGHT;
+            default -> SoundType.WOOD;
         };
     }
 

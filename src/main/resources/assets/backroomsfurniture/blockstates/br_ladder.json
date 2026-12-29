@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"backroomsfurniture:block/br_ladder"},"facing=east":{"model":"backroomsfurniture:block/br_ladder","y":90},"facing=south":{"model":"backroomsfurniture:block/br_ladder","y":180},"facing=west":{"model":"backroomsfurniture:block/br_ladder","y":270}}}

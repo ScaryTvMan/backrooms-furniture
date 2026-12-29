@@ -13,6 +13,7 @@ The first build downloads Minecraft and Forge and can take a while.
 - The 47 entity props (sofas, beds, signs and so on) are now blocks in one block space. 
   Large ones overlap neighbouring blocks visually, but their hitbox stays within their own space.
 - The 14 sofas/thrones that were rideable can be sat on (right-click with an empty hand).
+- The retextured base game blocks from the resource pack are separate blocks named "... (Backrooms)", with their own creative tab.
 - Blocks drop themselves when broken.
 - Walls behave like fences.
 - Costume pieces are armour with custom models.
