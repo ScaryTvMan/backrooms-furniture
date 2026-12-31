@@ -2,7 +2,6 @@ package com.backroomsfurniture;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
-import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.context.BlockPlaceContext;
@@ -67,10 +66,10 @@ public class FacingDecorBlock extends Block {
     }
 
     @Override
-    public InteractionResult use(BlockState state, Level level, BlockPos pos, Player player,
-                                 InteractionHand hand, BlockHitResult hit) {
+    protected InteractionResult useWithoutItem(BlockState state, Level level, BlockPos pos, Player player,
+                                               BlockHitResult hit) {
         if (data.seat == null || player.isShiftKeyDown() || player.isPassenger()
-                || !player.getItemInHand(hand).isEmpty()) {
+                || !player.getMainHandItem().isEmpty()) {
             return InteractionResult.PASS;
         }
         if (!level.isClientSide) {

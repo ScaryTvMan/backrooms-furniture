@@ -9,12 +9,10 @@ import net.minecraft.world.item.*;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.properties.BlockSetType;
-import net.minecraftforge.fml.common.Mod;
-import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
-import net.minecraftforge.eventbus.api.IEventBus;
-import net.minecraftforge.registries.DeferredRegister;
-import net.minecraftforge.registries.ForgeRegistries;
-import net.minecraftforge.registries.RegistryObject;
+import net.neoforged.bus.api.IEventBus;
+import net.neoforged.fml.common.Mod;
+import net.neoforged.neoforge.registries.DeferredHolder;
+import net.neoforged.neoforge.registries.DeferredRegister;
 
 import java.io.InputStream;
 import java.io.InputStreamReader;
@@ -26,25 +24,28 @@ import java.util.*;
 public class BackroomsFurniture {
     public static final String ID = "backroomsfurniture";
 
-    public static final DeferredRegister<Block> BLOCKS = DeferredRegister.create(ForgeRegistries.BLOCKS, ID);
-    public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(ForgeRegistries.ITEMS, ID);
-    public static final DeferredRegister<EntityType<?>> ENTITIES = DeferredRegister.create(ForgeRegistries.ENTITY_TYPES, ID);
+    public static final DeferredRegister<Block> BLOCKS = DeferredRegister.create(Registries.BLOCK, ID);
+    public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(Registries.ITEM, ID);
+    public static final DeferredRegister<EntityType<?>> ENTITIES = DeferredRegister.create(Registries.ENTITY_TYPE, ID);
     public static final DeferredRegister<CreativeModeTab> TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, ID);
 
-    public static final RegistryObject<EntityType<SeatEntity>> SEAT = ENTITIES.register("seat",
-            () -> EntityType.Builder.<SeatEntity>of(SeatEntity::new, MobCategory.MISC)
-                    .sized(0.01F, 0.01F).noSave().noSummon().build("seat"));
+    public static final DeferredRegister<ArmorMaterial> MATERIALS = DeferredRegister.create(Registries.ARMOR_MATERIAL, ID);
 
-    public BackroomsFurniture() {
+    public static final DeferredHolder<EntityType<?>, EntityType<SeatEntity>> SEAT = ENTITIES.register("seat",
+            () -> EntityType.Builder.<SeatEntity>of(SeatEntity::new, MobCategory.MISC)
+                    .sized(0.01F, 0.01F).passengerAttachments(0.25F).noSave().noSummon().build("seat"));
+
+    public BackroomsFurniture(IEventBus bus) {
         Content content = load();
-        Map<String, RegistryObject<Item>> items = new HashMap<>();
+        Map<String, DeferredHolder<Item, Item>> items = new HashMap<>();
 
         for (BlockData data : content.blocks) {
-            RegistryObject<Block> block = BLOCKS.register(data.id, () -> create(data));
+            DeferredHolder<Block, Block> block = BLOCKS.register(data.id, () -> create(data));
             items.put(data.id, ITEMS.register(data.id, () -> new BlockItem(block.get(), new Item.Properties())));
         }
         for (ArmorData data : content.armor) {
-            items.put(data.id, ITEMS.register(data.id, () -> new DecorArmorItem(data)));
+            DeferredHolder<ArmorMaterial, ArmorMaterial> material = MATERIALS.register(data.id, () -> DecorArmorItem.material(data));
+            items.put(data.id, ITEMS.register(data.id, () -> new DecorArmorItem(data, material)));
         }
         for (int i = 0; i < content.tabs.size(); i++) {
             List<String> ids = content.tabs.get(i);
@@ -56,11 +57,11 @@ public class BackroomsFurniture {
                     .build());
         }
 
-        IEventBus bus = FMLJavaModLoadingContext.get().getModEventBus();
         BLOCKS.register(bus);
         ITEMS.register(bus);
         ENTITIES.register(bus);
         TABS.register(bus);
+        MATERIALS.register(bus);
     }
 
     private static Block create(BlockData d) {
@@ -76,9 +77,9 @@ public class BackroomsFurniture {
             case "wall" -> new DecorWallBlock(p, d);
             case "pillar" -> new RotatedPillarBlock(p);
             case "glazed" -> new GlazedTerracottaBlock(p);
-            case "glass_block" -> new GlassBlock(p.isViewBlocking((s, l, pos) -> false).isSuffocating((s, l, pos) -> false));
-            case "trapdoor" -> new TrapDoorBlock(p, BlockSetType.ACACIA);
-            case "trapdoor_dark" -> new TrapDoorBlock(p, BlockSetType.DARK_OAK);
+            case "glass_block" -> new TransparentBlock(p.isViewBlocking((s, l, pos) -> false).isSuffocating((s, l, pos) -> false));
+            case "trapdoor" -> new TrapDoorBlock(BlockSetType.ACACIA, p);
+            case "trapdoor_dark" -> new TrapDoorBlock(BlockSetType.DARK_OAK, p);
             case "web" -> new WebBlock(p.noCollission());
             case "ladder" -> new LadderBlock(p) { };
             case "vine" -> new VineBlock(p.noCollission());

@@ -1,1 +1,1 @@
-{"parent":"minecraft:block/block","loader":"forge:obj","model":"backroomsfurniture:models/block/luzbarra.obj","flip_v":true,"ambientocclusion":false,"textures":{"t":"backroomsfurniture:block/pa_luzbarra","particle":"backroomsfurniture:block/pa_luzbarra"},"render_type":"minecraft:solid"}
+{"parent":"minecraft:block/block","loader":"neoforge:obj","model":"backroomsfurniture:models/block/luzbarra.obj","flip_v":true,"ambientocclusion":false,"textures":{"t":"backroomsfurniture:block/pa_luzbarra","particle":"backroomsfurniture:block/pa_luzbarra"},"render_type":"minecraft:solid"}

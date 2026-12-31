@@ -1,1 +1,1 @@
-{"parent":"minecraft:block/block","loader":"forge:obj","model":"backroomsfurniture:models/block/narenbag.obj","flip_v":true,"ambientocclusion":false,"textures":{"t":"backroomsfurniture:block/pa_narenbag","particle":"backroomsfurniture:block/pa_narenbag"},"render_type":"minecraft:solid"}
+{"parent":"minecraft:block/block","loader":"neoforge:obj","model":"backroomsfurniture:models/block/narenbag.obj","flip_v":true,"ambientocclusion":false,"textures":{"t":"backroomsfurniture:block/pa_narenbag","particle":"backroomsfurniture:block/pa_narenbag"},"render_type":"minecraft:solid"}

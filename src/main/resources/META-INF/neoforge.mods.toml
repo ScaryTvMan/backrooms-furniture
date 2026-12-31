@@ -1,5 +1,5 @@
 modLoader="javafml"
-loaderVersion="[47,)"
+loaderVersion="[1,)"
 license="All Rights Reserved"
 
 [[mods]]
@@ -8,18 +8,18 @@ version="1.0.0"
 displayName="Backrooms Furniture and Blocks"
 authors="Elytheartist"
 credits="Original Bedrock add-on by Elytheartist; translation by TF Studios"
-description="Decorative Backrooms furniture and blocks. Forge port of the Bedrock add-on."
+description="Decorative Backrooms furniture and blocks. NeoForge port of the Bedrock add-on."
 
 [[dependencies.backroomsfurniture]]
-modId="forge"
-mandatory=true
-versionRange="[47,)"
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
 ordering="NONE"
 side="BOTH"
 
 [[dependencies.backroomsfurniture]]
 modId="minecraft"
-mandatory=true
-versionRange="[1.20.1,1.21)"
+type="required"
+versionRange="[1.21.1]"
 ordering="NONE"
 side="BOTH"
